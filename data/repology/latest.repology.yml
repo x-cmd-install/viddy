@@ -1,16 +1,3 @@
-- repo: alpine_3_17
-  subrepo: community
-  srcname: viddy
-  binname: viddy
-  visiblename: viddy
-  version: 0.3.6
-  origversion: 0.3.6-r9
-  status: outdated
-  summary: Modern watch command. Time machine and pager etc.
-  maintainers:
-    - marvin@xsteadfastx.org
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: viddy
@@ -141,6 +128,32 @@
     - wanghao03@loongson.cn
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: viddy
+  binname: viddy
+  visiblename: viddy
+  version: 0.4.0
+  origversion: 0.4.0-r23
+  status: outdated
+  summary: Modern watch command, time machine and pager
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: viddy
+  binname: viddy-doc
+  visiblename: viddy-doc
+  version: 0.4.0
+  origversion: 0.4.0-r23
+  status: outdated
+  summary: Modern watch command, time machine and pager (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: viddy
@@ -238,11 +251,11 @@
   binname: viddy
   visiblename: sysutils/viddy
   version: 0.3.4
-  origversion: 0.3.4_47
+  origversion: 0.3.4_48
   status: outdated
   summary: Modern watch command
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - sysutils
 - repo: homebrew
@@ -321,6 +334,18 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: viddy
+  visiblename: viddy
+  version: 1.3.1
+  origversion: null
+  status: newest
+  summary: Modern `watch` command
+  maintainers:
+    - j-hui@cs.columbia.edu
+    - phanirithvij2000@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: viddy
   visiblename: viddy
   version: 1.3.1
