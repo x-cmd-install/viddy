@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,464 · **Forks**: 103 · **Open issues**: 90 · **Contributors**: 31
+- **Stars**: 5,465 · **Forks**: 103 · **Open issues**: 90 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 87 · **Open PRs**: 16 · **Closed issues**: 63 · **Open issues**: 27 · **Commits**: 308
+- **Releases**: 42 · **Merged PRs**: 87 · **Open PRs**: 16 · **Closed issues**: 64 · **Open issues**: 26 · **Commits**: 308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last180d | 2026-06-27 | 0 | 1 | 9 | 0 | 2 | 1 |
-| 360d | 2025-12-29 | 1 | 3 | 11 | 2 | 3 | 4 |
-| last720d | 2025-01-03 | 1 | 3 | 16 | 5 | 15 | 7 |
+| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last180d | 2026-06-28 | 0 | 1 | 9 | 1 | 1 | 1 |
+| 360d | 2025-12-30 | 1 | 3 | 11 | 3 | 2 | 4 |
+| last720d | 2025-01-04 | 1 | 3 | 16 | 6 | 14 | 7 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for viddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:03:33Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:58:47Z._
