@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: viddy
+  binname: viddy
+  visiblename: viddy
+  version: 1.3.1
+  origversion: 1.3.1-1
+  status: newest
+  summary: A modern watch command
+  maintainers:
+    - gilcu3@aur
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: viddy
@@ -209,18 +221,6 @@
   categories:
     - utils
 - repo: aur
-  srcname: viddy
-  binname: viddy
-  visiblename: viddy
-  version: 1.3.1
-  origversion: 1.3.1-1
-  status: newest
-  summary: A modern watch command
-  maintainers:
-    - gilcu3@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: viddy-bin
   binname: viddy-bin
   visiblename: viddy-bin
@@ -404,3 +404,41 @@
   summary: A modern watch command
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: viddy
+  binname: viddy
+  visiblename: viddy
+  version: 1.3.1
+  origversion: 1.3.1-1
+  status: newest
+  summary: A modern watch command
+  maintainers:
+    - gilcu3@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: viddy-bin
+  binname: viddy-bin
+  visiblename: viddy-bin
+  version: 1.3.1
+  origversion: 1.3.1-1
+  status: newest
+  summary: A modern watch command. Time machine and pager.
+  maintainers:
+    - solnce@aur
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: viddy-git
+  binname: viddy-git
+  visiblename: viddy-git
+  version: 1.3.0.r5.gad1f0fe
+  origversion: 1.3.0.r5.gad1f0fe-1
+  status: rolling
+  summary: A modern watch command
+  maintainers:
+    - chi_tang@aur
+    - nekoray_ci@aur
+  licenses:
+    - MIT
