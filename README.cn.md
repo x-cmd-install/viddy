@@ -46,22 +46,22 @@ x install viddy
 
 ## 流行度
 
-- **Star**: 5,465 · **Fork**: 104 · **开放 issue**: 90 · **贡献者**: 31
+- **Star**: 5,465 · **Fork**: 105 · **开放 issue**: 90 · **贡献者**: 31
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 87 · **开放 PR**: 16 · **已关闭 issue**: 64 · **开放 issue**: 26 · **提交数**: 308
+- **发布数**: 42 · **已合并 PR**: 87 · **开放 PR**: 17 · **已关闭 issue**: 64 · **开放 issue**: 26 · **提交数**: 308
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 1 | 9 | 1 | 1 | 1 |
-| 360d | 2026-01-05 | 1 | 3 | 11 | 3 | 2 | 4 |
-| last720d | 2025-01-10 | 1 | 3 | 16 | 6 | 14 | 7 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 1 | 10 | 1 | 1 | 1 |
+| 360d | 2026-01-06 | 1 | 3 | 12 | 3 | 2 | 4 |
+| last720d | 2025-01-11 | 1 | 3 | 17 | 6 | 14 | 7 |
 
 ## Release 资产
 
@@ -80,17 +80,6 @@ x install viddy
 | [viddy-v1.3.1-windows-x86_64.sha256](https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-windows-x86_64.sha256) | 65 B | `native/win/x64` |
 | [viddy-v1.3.1-windows-x86_64.tar.gz](https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-windows-x86_64.tar.gz) | 3.1 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/viddy) 上共有 **36** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.3.1` | ✅ latest |
-| Nix unstable | `1.3.1` | ✅ latest |
-| Alpine edge | `0.4.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.3.1` | ✅ latest |
-
 ## 改进这些数据
 
 viddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `viddy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +89,4 @@ viddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:17:04Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:50:46Z._

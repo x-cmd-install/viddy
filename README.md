@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,465 · **Forks**: 104 · **Open issues**: 90 · **Contributors**: 31
+- **Stars**: 5,465 · **Forks**: 105 · **Open issues**: 90 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 87 · **Open PRs**: 16 · **Closed issues**: 64 · **Open issues**: 26 · **Commits**: 308
+- **Releases**: 42 · **Merged PRs**: 87 · **Open PRs**: 17 · **Closed issues**: 64 · **Open issues**: 26 · **Commits**: 308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 1 | 9 | 1 | 1 | 1 |
-| 360d | 2026-01-05 | 1 | 3 | 11 | 3 | 2 | 4 |
-| last720d | 2025-01-10 | 1 | 3 | 16 | 6 | 14 | 7 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 1 | 10 | 1 | 1 | 1 |
+| 360d | 2026-01-06 | 1 | 3 | 12 | 3 | 2 | 4 |
+| last720d | 2025-01-11 | 1 | 3 | 17 | 6 | 14 | 7 |
 
 ## Release assets
 
@@ -80,17 +80,6 @@ Lowest-scoring checks:
 | [viddy-v1.3.1-windows-x86_64.sha256](https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-windows-x86_64.sha256) | 65 B | `native/win/x64` |
 | [viddy-v1.3.1-windows-x86_64.tar.gz](https://github.com/sachaos/viddy/releases/download/v1.3.1/viddy-v1.3.1-windows-x86_64.tar.gz) | 3.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **36** distros on [repology.org](https://repology.org/project/viddy). **14** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.3.1` | ✅ latest |
-| Nix unstable | `1.3.1` | ✅ latest |
-| Alpine edge | `0.4.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.3.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for viddy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `viddy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +89,4 @@ Install metadata for viddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:04Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:50:45Z._
